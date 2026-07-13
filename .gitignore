@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temporary files
+*.log
+*.pcap
+
+# Virtual environments
+venv/
+.env
+.venv/
+
+# IDE junk (if you use VS Code or PyCharm)
+.vscode/
+.idea/
