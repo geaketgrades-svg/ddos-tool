@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "report": {
+    "target_ip": "203.0.113.1",
+    "target_port": 80,
+    "duration": 60,
+    "rate_per_vector": 1000,
+    "vectors": ["SYNFlood", "UDPFlood", "ICMPFlood"],
+    "total_packets_sent": 180000,
+    "total_bytes_sent": 262800000,
+    "elapsed_seconds": 60.2,
+    "packets_per_second": 2990.0
+  }
+}
